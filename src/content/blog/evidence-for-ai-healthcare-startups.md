@@ -4,10 +4,15 @@ description: "Accuracy on a test set is only the first step. Here is the evidenc
 publishDate: 2026-12-22
 category: Artificial Intelligence
 tags: ["Medical AI", "Healthcare startups", "Digital health", "Health economics"]
+coverImage:
+  src: /images/journal/evidence-for-ai-healthcare-startups.webp
+  alt: "A silicon chip rests on the lowest of three stepped, clear glass plates on a charcoal surface."
+  width: 1440
+  height: 810
 featured: false
 seoTitle: "AI healthcare startups: the evidence buyers and investors look for"
 seoDescription: "What evidence does an AI healthcare startup need? From validation and live clinical testing to trials and cost-effectiveness, a practical guide for founders."
-draft: true # Set to false after adding the cover image and coverImage block.
+draft: false
 takeaways:
   - "Regulatory authorization and published clinical evidence are separate questions. Plan for both."
   - "Evidence builds in stages: model validation, early live evaluation, comparative studies and economic analysis, each with its own reporting standard."
