@@ -37,36 +37,42 @@ export const profile = {
   interests: ["Clinical Medicine", "Clinical Research", "Evidence-Based Medicine", "Healthcare Management", "Digital Health", "Healthcare Innovation"],
   research: [
     {
+      id: "clinical-research",
       title: "Clinical research",
       icon: "activity",
       description:
         "How clinical questions become studies that can inform patient care.",
     },
     {
+      id: "neuroscience",
       title: "Neuroscience",
       icon: "brain",
       description:
         "The relationship between brain structure, function, and clinical observations.",
     },
     {
+      id: "ai-in-healthcare",
       title: "AI in healthcare",
       icon: "network",
       description:
         "How to evaluate medical AI in the settings where people use it.",
     },
     {
+      id: "evidence-based-medicine",
       title: "Evidence-based medicine",
       icon: "book",
       description:
         "Reading and interpreting evidence in the context of a clinical decision.",
     },
     {
+      id: "epidemiology",
       title: "Epidemiology",
       icon: "chart",
       description:
         "How study design shapes our understanding of health across populations.",
     },
     {
+      id: "healthcare-innovation",
       title: "Healthcare innovation",
       icon: "layers",
       description:

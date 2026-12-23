@@ -1,28 +1,22 @@
 ---
 import Base from "../layouts/Base.astro";
 import Icon from "../components/Icon.astro";
-
-import { localeFromPath, translator } from "../i18n/locales";
-import { profileFor } from "../i18n/profile";
-
-const locale = localeFromPath(Astro.url.pathname);
-const t = translator(locale);
-const profile = profileFor(locale);
+import { profile } from "../data/profile";
 
 const interests = [
-  t("Clinical & Medical Research", "پژوهش بالینی و پزشکی"),
-  t("Healthcare Innovation", "نوآوری در سلامت"),
-  t("Digital Health", "سلامت دیجیتال"),
-  t("Startup Partnerships", "همکاری با کسب‌وکارهای نوپا"),
-  t("Academic Opportunities", "فرصت‌های دانشگاهی"),
-  t("Scientific Writing", "نگارش علمی"),
+  "Clinical & Medical Research",
+  "Healthcare Innovation",
+  "Digital Health",
+  "Startup Partnerships",
+  "Academic Opportunities",
+  "Scientific Writing",
 ];
 ---
 
 <Base
-  title={t("Contact and Professional Profiles | Mohammadreza Norouzi", "تماس و نمایه‌های حرفه‌ای | محمدرضا نوروزی")}
-  description={t("Find verified public profiles and professional contact information for Mohammadreza Norouzi, a medical graduate based in Vancouver, Canada.", "اطلاعات تماس کاری و نمایه‌های عمومی تأییدشدهٔ محمدرضا نوروزی، دانش‌آموختهٔ پزشکی ساکن ونکوور کانادا.")}
-  label={t("Contact", "تماس")}
+  title="Contact and Professional Profiles | Mohammadreza Norouzi"
+  description="Find verified public profiles and professional contact information for Mohammadreza Norouzi, a medical graduate based in Vancouver, Canada."
+  label="Contact"
 >
   <div class="contact" data-contact>
     <div class="contact-light" aria-hidden="true"></div>
@@ -30,21 +24,21 @@ const interests = [
       <header class="invitation" data-contact-stage="invitation">
         <p class="eyebrow">
           <span aria-hidden="true"></span>
-          {t("Contact / Collaboration", "تماس / همکاری")}
+          Contact / Collaboration
         </p>
-        <h1>{t("Let's Build", "بیایید با هم")} <em>{t("Better Healthcare.", "مراقبت بهتری فراهم کنیم.")}</em></h1>
+        <h1>Let's Build <em>Better Healthcare.</em></h1>
       </header>
 
       <div class="contact-details">
         <div class="contact-intro" data-contact-stage="intro">
           <p class="contact-lead">
-            {t("Meaningful progress begins with meaningful connections.", "پیشرفت پایدار از ارتباط‌های سازنده آغاز می‌شود.")}
+            Meaningful progress begins with meaningful connections.
           </p>
           <p>
-            {t("I'm interested in connecting with researchers, healthcare professionals, entrepreneurs, and organisations working to advance medicine and improve healthcare systems.", "مایلم با پژوهشگران، متخصصان سلامت، کارآفرینان و سازمان‌هایی ارتباط برقرار کنم که برای پیشرفت پزشکی و بهبود نظام‌های سلامت تلاش می‌کنند.")}
+            I'm interested in connecting with researchers, healthcare professionals, entrepreneurs, and organisations working to advance medicine and improve healthcare systems.
           </p>
           <p>
-            {t("Whether you're exploring research collaboration, digital health, healthcare innovation, startup partnerships, academic opportunities, or scientific writing, I'd welcome the conversation.", "اگر به همکاری پژوهشی، سلامت دیجیتال، نوآوری در سلامت، همکاری با کسب‌وکارهای نوپا، فرصت‌های دانشگاهی یا نگارش علمی علاقه‌مندید، از گفت‌وگو با شما استقبال می‌کنم.")}
+            Whether you're exploring research collaboration, digital health, healthcare innovation, startup partnerships, academic opportunities, or scientific writing, I'd welcome the conversation.
           </p>
         </div>
 
@@ -53,13 +47,13 @@ const interests = [
           aria-labelledby="contact-email"
           data-contact-stage="channels"
         >
-          <h2 id="contact-email" class="small-label">{t("Direct email", "ایمیل مستقیم")}</h2>
+          <h2 id="contact-email" class="small-label">Direct email</h2>
           <a class="button contact-button" href={"mailto:" + profile.email}>
-            {t("Start a Conversation", "گفت‌وگو را آغاز کنید")}
+            Start a Conversation
             <Icon name="arrow" size={18} />
           </a>
           <p class="contact-address"><bdi dir="ltr">{profile.email}</bdi></p>
-          <ul class="contact-profiles" role="list" aria-label={t("Professional profiles", "نمایه‌های حرفه‌ای")}>
+          <ul class="contact-profiles" role="list" aria-label="Professional profiles">
             {
               profile.profiles.map(({ label, url }) => (
                 <li>
@@ -75,7 +69,7 @@ const interests = [
       </div>
 
       <section class="contact-interests" aria-labelledby="contact-interests">
-        <h2 id="contact-interests" class="small-label">{t("Open to collaboration", "آمادهٔ همکاری")}</h2>
+        <h2 id="contact-interests" class="small-label">Open to collaboration</h2>
         <ul class="tags" role="list">
           {
             interests.map((interest) => (
