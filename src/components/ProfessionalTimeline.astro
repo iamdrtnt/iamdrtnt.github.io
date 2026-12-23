@@ -1,7 +1,5 @@
 ---
-import { localeFromPath } from "../i18n/locales";
-import { timelineFor } from "../i18n/profile";
-const professionalTimeline = timelineFor(localeFromPath(Astro.url.pathname));
+import { professionalTimeline } from "../data/profile";
 ---
 
 <ol class="professional-timeline" role="list">
@@ -9,7 +7,7 @@ const professionalTimeline = timelineFor(localeFromPath(Astro.url.pathname));
     <li class={stage.status}>
       <p class="kicker">{stage.status === "completed" ? <bdi dir="ltr">{stage.label}</bdi> : stage.label}</p>
       <h3>{stage.title}</h3>
-      {stage.place && <p class="place">{stage.place}</p>}
+      {"place" in stage && <p class="place">{stage.place}</p>}
       <p class="detail">{stage.detail}</p>
       {stage.status === "future" && <span class="continuation" aria-hidden="true"></span>}
     </li>

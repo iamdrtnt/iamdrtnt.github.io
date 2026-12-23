@@ -46,8 +46,4 @@ const blog = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/blog" }),
   schema: articleSchema,
 });
-const blogFa = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/blog-fa" }),
-  schema: articleSchema,
-});
-export const collections = { blog, blogFa };
+export const collections = { blog };

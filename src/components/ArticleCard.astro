@@ -1,27 +1,24 @@
 ---
 import { articleUrl, dateLabel, readingLabel, type Article } from "../lib/articles";
-import { localeFromPath } from "../i18n/locales";
-import { categoryLabel } from "../i18n/categories";
 import Icon from "./Icon.astro";
 interface Props {
   post: Article;
 }
 const { post } = Astro.props;
-const locale = localeFromPath(Astro.url.pathname);
 ---
 
 <article class="article-card" data-category={post.data.category}>
-  <p class="kicker">{categoryLabel(post.data.category, locale)}</p>
+  <p class="kicker">{post.data.category}</p>
   <h3>
-    <a href={articleUrl(post.id, locale)}>{post.data.title}</a>
+    <a href={articleUrl(post.id)}>{post.data.title}</a>
   </h3>
   <p>{post.data.description}</p>
   <div class="card-bottom">
     <span>
       <time datetime={post.data.publishDate.toISOString()}>
-        {dateLabel(post.data.publishDate, locale)}
+        {dateLabel(post.data.publishDate)}
       </time>{" "}
-      · {readingLabel(post, locale)}
+      · {readingLabel(post)}
     </span>
     <Icon name="arrow" size={18} />
   </div>
