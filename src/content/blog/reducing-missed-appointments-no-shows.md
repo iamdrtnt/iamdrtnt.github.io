@@ -4,11 +4,15 @@ description: "Missed appointments waste clinical time and can signal patients at
 publishDate: 2026-12-28
 category: Healthcare Management
 tags: ["Healthcare operations", "Patient access", "Primary healthcare", "Digital health"]
+coverImage:
+  src: /images/journal/reducing-missed-appointments-no-shows.webp
+  alt: "A brushed-steel card holder with one empty slot beside four filled with white cards, next to a silver pocket watch on a charcoal surface."
+  width: 1440
+  height: 810
 featured: false
 seoTitle: "How to reduce patient no-shows: evidence for clinics and health systems"
 seoDescription: "How common are patient no-shows, and what reduces them? Evidence on text reminders, message wording, open access scheduling and AI prediction for health managers."
-# Set draft to false once the cover image has been added.
-draft: true
+draft: false
 takeaways:
   - "Across 105 studies, the average no-show rate was about 23%, with wide variation by region and setting."
   - "Text message reminders improved attendance in randomized trials, and the wording of the message can change their effect."
